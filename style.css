@@ -1,0 +1,114 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:black;
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+text-align:center;
+padding:30px;
+z-index:2;
+}
+
+#giftBox{
+animation: fadeIn 2s;
+}
+
+.gift{
+font-size:120px;
+animation: bounce 2s infinite;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:18px;
+margin-top:20px;
+background:white;
+color:black;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#content{
+display:none;
+animation:fadeIn 2s;
+}
+
+.photo{
+width:280px;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+margin:20px 0;
+box-shadow:0 0 30px rgba(255,255,255,.4);
+}
+
+.message{
+max-width:700px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+padding:20px;
+}
+
+#finalBtn{
+display:none;
+}
+
+#finalMessage{
+margin-top:30px;
+font-size:24px;
+color:#ffd700;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* Stars */
+
+#stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+overflow:hidden;
+z-index:0;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+0%{opacity:.2;}
+50%{opacity:1;}
+100%{opacity:.2;}
+}

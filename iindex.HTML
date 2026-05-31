@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Amina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<audio id="music" loop>
+    <source src="music.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <div id="giftBox">
+        <div class="gift">🎁</div>
+        <h2>Une surprise t'attend...</h2>
+        <button onclick="openGift()">Open The Gift</button>
+    </div>
+
+    <div id="content">
+
+        <h1>🎂 Happy Birthday Amina ❤️</h1>
+
+        <img src="photo.jpg" class="photo">
+
+        <div class="message">
+            <p id="text"></p>
+        </div>
+
+        <button id="finalBtn" onclick="showFinalMessage()">
+            One Last Message 💌
+        </button>
+
+        <div id="finalMessage"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
